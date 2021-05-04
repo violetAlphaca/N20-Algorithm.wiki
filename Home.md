@@ -1,6 +1,6 @@
 # 2021년 문제 리스트
 
-## 5월 12일
+## 5월 12일 (예정)
 1. [BOJ 1039. 교환](https://www.acmicpc.net/problem/1039)
 2. LeetCode https://leetcode.com/problems/decoded-string-at-index/
 3. Leetcode https://leetcode.com/problems/queens-that-can-attack-the-king/
