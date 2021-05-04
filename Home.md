@@ -1,6 +1,11 @@
 # 2021년 문제 리스트
 
-## 5월 4일 (예정)
+## 5월 12일
+1. [BOJ 1039. 교환](https://www.acmicpc.net/problem/1039)
+2. LeetCode https://leetcode.com/problems/decoded-string-at-index/
+3. Leetcode https://leetcode.com/problems/queens-that-can-attack-the-king/
+
+## 5월 4일
 1. [BOJ 1030. 프렉탈 평면](https://www.acmicpc.net/problem/1030)
 2. [CF 1519-C. Berland Regional](https://codeforces.com/contest/1519/problem/C) - DP로 접근했는데 시간 터짐
 3. [CF 1519-D. Maximum Sum of Products](https://codeforces.com/contest/1519/problem/D) - ternary search (삼분 탐색)
