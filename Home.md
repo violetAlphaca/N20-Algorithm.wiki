@@ -1,6 +1,6 @@
 # 2021년 문제 리스트
 
-## 5월 20일(목, 예정)
+## 5월 20일(목 11AM, 예정)
 1. [BOJ 1060. 좋은 수](https://www.acmicpc.net/problem/1060)
 2. LeetCode https://leetcode.com/problems/minimum-falling-path-sum-ii/
 3. Leetcode https://leetcode.com/problems/permutations/
