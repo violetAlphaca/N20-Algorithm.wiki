@@ -1,6 +1,11 @@
 # 2021년 문제 리스트
 
-## 5월 12일 (예정)
+## 5월 20일(목)
+1. [BOJ 1060. 좋은 수](https://www.acmicpc.net/problem/1060)
+2. LeetCode https://leetcode.com/problems/minimum-falling-path-sum-ii/
+3. Leetcode https://leetcode.com/problems/permutations/
+
+## 5월 12일
 1. [BOJ 1039. 교환](https://www.acmicpc.net/problem/1039)
 2. LeetCode https://leetcode.com/problems/decoded-string-at-index/
 3. Leetcode https://leetcode.com/problems/queens-that-can-attack-the-king/
