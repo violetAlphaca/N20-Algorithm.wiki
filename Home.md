@@ -1,6 +1,22 @@
 # 2021년 문제 리스트
 
-## 5월 20일(목 11AM, 예정)
+## 6월 9일 11AM (예정)
+1. 스도쿠 https://www.acmicpc.net/problem/2580
+2. 스도미노쿠 https://www.acmicpc.net/problem/4574
+3. 알파벳 https://www.acmicpc.net/problem/1987
+
+## 6월 2일
+1. 테트로미노 https://www.acmicpc.net/problem/14500
+2. 두 동전 https://www.acmicpc.net/problem/16197
+3. N-Queen https://www.acmicpc.net/problem/9663
+문제 목록: https://www.acmicpc.net/workbook/view/3973
+
+## 5월 26일
+1. https://leetcode.com/problems/stream-of-characters/
+2. https://leetcode.com/problems/xor-queries-of-a-subarray/
+3. 다이아몬드 광산 https://www.acmicpc.net/problem/1028
+
+## 5월 18일
 1. [BOJ 1060. 좋은 수](https://www.acmicpc.net/problem/1060)
 2. LeetCode https://leetcode.com/problems/minimum-falling-path-sum-ii/
 3. Leetcode https://leetcode.com/problems/permutations/
