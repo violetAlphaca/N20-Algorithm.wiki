@@ -1,10 +1,10 @@
 # 2021년 문제 리스트
 
-## 6월 23일 11AM 
+## 6월 23일
  1. 에너지 모으기 https://www.acmicpc.net/problem/16198
  2. 부분수열의 합 https://www.acmicpc.net/problem/14225
 
-## 6월 9일 11AM 
+## 6월 9일
 1. 스도쿠 https://www.acmicpc.net/problem/2580
 2. 스도미노쿠 https://www.acmicpc.net/problem/4574
 3. 알파벳 https://www.acmicpc.net/problem/1987
